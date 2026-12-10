@@ -399,4 +399,4 @@ Les schémas de `docs/images/` ont été réalisés pour ce projet ; les figures
 
 ---
 
-**Auteure (Tâche 1)** : Imane Boujaj · **Groupe** : *[noms des membres]* · **Encadrant** : *[nom]*
+**Auteure (Tâche 1)** : Imane Boujaj · **Groupe** : *[Safae Wardi , Chaymae Hanini,Yasmine Fatih]* ·
